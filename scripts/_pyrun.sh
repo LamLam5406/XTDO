@@ -31,9 +31,10 @@ if [ -z "$PY" ]; then
     PY="py -3"
   else
     # PATH lookup failed — probe standard Windows install locations.
+    # Dùng $HOME thay vì glob * để tránh lỗi khi tên user có dấu cách.
     shopt -s nullglob 2>/dev/null || true
     for cand in \
-      /c/Users/*/AppData/Local/Programs/Python/Python*/python.exe \
+      "$HOME/AppData/Local/Programs/Python/Python"*/python.exe \
       "/c/Program Files/Python"*/python.exe \
       "/c/Program Files (x86)/Python"*/python.exe \
       /c/Python*/python.exe; do
