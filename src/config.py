@@ -26,10 +26,17 @@ class Settings(BaseSettings):
     llm_temperature: float = Field(default=0.7, ge=0.0, le=2.0)
 
     # Database
-    database_url: str = "sqlite:///./data/app.db"
+    database_url: str = "postgresql://postgres:postgres@localhost:5432/diabetes_db"
 
-    # Vector Store
-    chroma_persist_dir: str = "./data/chroma"
+    # Data Pipeline & Vector Store (Qdrant)
+    data_version: str = "v1"
+    data_dir: str = "./data/v1"
+    log_dir: str = "./logs"
+    qdrant_host: str = "localhost"
+    qdrant_port: int = 6333
+    qdrant_api_key: str = ""
+    qdrant_collection: str = "diabetes_medical_kb_v1"
+    embedding_model_name: str = "text-embedding-3-small"
 
 
 @lru_cache

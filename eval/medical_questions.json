@@ -1,0 +1,246 @@
+[
+  {
+    "question_id": "q01",
+    "question": "Những triệu chứng cảnh báo sớm của bệnh tiểu đường tuýp 2 là gì?",
+    "category": "symptom",
+    "expected_section": "Triệu chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["khát nước", "đi tiểu nhiều", "sút cân", "mệt mỏi", "nhìn mờ"]
+  },
+  {
+    "question_id": "q02",
+    "question": "Làm thế nào để phân biệt triệu chứng tiểu đường tuýp 1 và tuýp 2?",
+    "category": "symptom",
+    "expected_section": "Triệu chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["khởi phát nhanh", "tuýp 1 rầm rộ", "tuýp 2 âm thầm", "tuổi phát bệnh"]
+  },
+  {
+    "question_id": "q03",
+    "question": "Vì sao người bệnh tiểu đường hay bị khô miệng và khát nước liên tục?",
+    "category": "symptom",
+    "expected_section": "Triệu chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["đường huyết cao", "thận đào thải", "mất nước", "đi tiểu nhiều"]
+  },
+  {
+    "question_id": "q04",
+    "question": "Tại sao vết thương ở người tiểu đường lại rất lâu lành?",
+    "category": "symptom",
+    "expected_section": "Triệu chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["tuần hoàn kém", "tổn thương mạch máu", "nhiễm trùng", "sức đề kháng giảm"]
+  },
+  {
+    "question_id": "q05",
+    "question": "Triệu chứng hạ đường huyết đột ngột biểu hiện như thế nào?",
+    "category": "symptom",
+    "expected_section": "Triệu chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["vã mồ hôi", "run tay chân", "tim đập nhanh", "chóng mặt", "vắng ý thức"]
+  },
+  {
+    "question_id": "q06",
+    "question": "Dấu hiệu nhận biết hiện tượng tăng đường huyết cấp tính là gì?",
+    "category": "symptom",
+    "expected_section": "Triệu chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["thở mùi xe ton", "buồn nôn", "lơ mơ", "khát nước dữ dội"]
+  },
+
+  {
+    "question_id": "q07",
+    "question": "Người bệnh tiểu đường tuýp 2 nên xây dựng chế độ ăn như thế nào?",
+    "category": "diet",
+    "expected_section": "Chế độ ăn",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["chất xơ", "hạn chế tinh bột", "giảm đường", "chia nhỏ bữa ăn", "rau xanh"]
+  },
+  {
+    "question_id": "q08",
+    "question": "Bệnh nhân tiểu đường có được ăn trái cây ngọt không?",
+    "category": "diet",
+    "expected_section": "Chế độ ăn",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["chỉ số GI", "trái cây ít đường", "táo", "bưởi", "ăn nguyên quả"]
+  },
+  {
+    "question_id": "q09",
+    "question": "Nguyên tắc chia khay thức ăn (Plate Method) cho người tiểu đường là gì?",
+    "category": "diet",
+    "expected_section": "Chế độ ăn",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["1/2 rau xanh", "1/4 đạm", "1/4 tinh bột", "kiểm soát khẩu phần"]
+  },
+  {
+    "question_id": "q10",
+    "question": "Người đái tháo đường có nên bỏ hẳn cơm trắng và tinh bột không?",
+    "category": "diet",
+    "expected_section": "Chế độ ăn",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["không nên bỏ hẳn", "gạo lứt", "yến mạch", "tinh bột phức hợp"]
+  },
+  {
+    "question_id": "q11",
+    "question": "Loại đồ uống nào người bệnh tiểu đường tuyệt đối nên tránh?",
+    "category": "diet",
+    "expected_section": "Chế độ ăn",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["nước ngọt có gas", "nước ép đóng chai", "rượu bia", "đồ uống thêm đường"]
+  },
+  {
+    "question_id": "q12",
+    "question": "Thức ăn đêm nào phù hợp cho bệnh nhân tiểu đường tránh hạ đường huyết đêm?",
+    "category": "diet",
+    "expected_section": "Chế độ ăn",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["sữa không đường", "hạt hạnh nhân", "bánh quy nguyên cám", "bữa phụ nhẹ"]
+  },
+
+  {
+    "question_id": "q13",
+    "question": "Khi nào người bệnh đái tháo đường bắt buộc phải tiêm Insulin?",
+    "category": "medicine",
+    "expected_section": "Điều trị",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["tuýp 1 bắt buộc", "tuýp 2 kháng thuốc", "chữa thai kỳ", "suy gan suy thận"]
+  },
+  {
+    "question_id": "q14",
+    "question": "Những lưu ý quan trọng khi vị trí tiêm Insulin để tránh loạn dưỡng mỡ?",
+    "category": "medicine",
+    "expected_section": "Điều trị",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["luay vị trí tiêm", "bụng", "đùi", "bắp tay", "tránh tiêm cùng một điểm"]
+  },
+  {
+    "question_id": "q15",
+    "question": "Chỉ số HbA1c bao nhiêu thì bắt đầu cần dùng thuốc điều trị đái tháo đường?",
+    "category": "medicine",
+    "expected_section": "Chẩn đoán",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["HbA1c từ 6.5%", "metformin", "đơn trị liệu", "kết hợp thuốc"]
+  },
+  {
+    "question_id": "q16",
+    "question": "Tác dụng phụ thường gặp của thuốc Metformin là gì và xử trí ra sao?",
+    "category": "medicine",
+    "expected_section": "Điều trị",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["rối loạn tiêu hóa", "đầy hơi", "tiêu chảy", "uống trong bữa ăn"]
+  },
+  {
+    "question_id": "q17",
+    "question": "Bảo quản bút tiêm Insulin chưa mở và đang sử dụng như thế nào cho đúng?",
+    "category": "medicine",
+    "expected_section": "Điều trị",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["ngăn mát tủ lạnh", "nhiệt độ phòng", "tránh ánh nắng", "hạn 28 ngày"]
+  },
+  {
+    "question_id": "q18",
+    "question": "Quên uống một liều thuốc đái tháo đường thì nên làm gì?",
+    "category": "medicine",
+    "expected_section": "Điều trị",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["uống ngay khi nhớ", "bỏ qua nếu gần liều tiếp", "không gấp đôi liều"]
+  },
+
+  {
+    "question_id": "q19",
+    "question": "Biến chứng bàn chân tiểu đường nguy hiểm như thế nào và cách phòng ngừa?",
+    "category": "complication",
+    "expected_section": "Biến chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["loét bàn chân", "hoại tử", "cắt cụt chi", "vệ sinh hàng ngày", "đi giày êm"]
+  },
+  {
+    "question_id": "q20",
+    "question": "Tiểu đường gây ra những biến chứng gì trên mắt và thị lực?",
+    "category": "complication",
+    "expected_section": "Biến chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["bệnh võng mạc", "đục thủy tinh thể", "tăng nhãn áp", "mù lòa"]
+  },
+  {
+    "question_id": "q21",
+    "question": "Ảnh hưởng của đái tháo đường lên chức năng thận (Bệnh thận tiểu đường) là gì?",
+    "category": "complication",
+    "expected_section": "Biến chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["đạm niệu", "microalbumin", "suy thận mạn", "lọc máu"]
+  },
+  {
+    "question_id": "q22",
+    "question": "Làm thế nào để phòng tránh biến chứng tim mạch và đột quỵ ở người tiểu đường?",
+    "category": "complication",
+    "expected_section": "Biến chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["kiểm soát huyết áp", "giảm mỡ máu", "ngưng hút thuốc", "xét nghiệm lipid"]
+  },
+  {
+    "question_id": "q23",
+    "question": "Biến chứng thần kinh ngoại biên ở người đái tháo đường có biểu hiện ra sao?",
+    "category": "complication",
+    "expected_section": "Biến chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["tê bì", "nóng rát", "cảm giác kim châm", "mất cảm giác đau"]
+  },
+  {
+    "question_id": "q24",
+    "question": "Hội chứng nhiễm toan ceton (DKA) do tiểu đường cấp tính xử trí khẩn cấp thế nào?",
+    "category": "complication",
+    "expected_section": "Biến chứng",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["cấp cứu ngay", "truyền dịch", "tiêm insulin liên tục", "điều chỉnh điện giải"]
+  },
+
+  {
+    "question_id": "q25",
+    "question": "Thời lượng và cường độ tập thể dục tốt nhất cho bệnh nhân tiểu đường là bao nhiêu?",
+    "category": "exercise",
+    "expected_section": "Vận động",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["150 phút mỗi tuần", "30 phút mỗi ngày", "cường độ trung bình", "đi bộ nhanh"]
+  },
+  {
+    "question_id": "q26",
+    "question": "Cần kiểm tra chỉ số đường huyết trước và sau khi tập thể dục như thế nào?",
+    "category": "exercise",
+    "expected_section": "Vận động",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["đo trước khi tập", "dưới 100 mg/dL ăn nhẹ", "trên 250 mg/dL hoãn tập"]
+  },
+  {
+    "question_id": "q27",
+    "question": "Các môn thể thao nào an toàn và phù hợp nhất cho người tiểu đường?",
+    "category": "exercise",
+    "expected_section": "Vận động",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["đi bộ", "đạp xe", "bơi lội", "yoga", "dưỡng sinh"]
+  },
+  {
+    "question_id": "q28",
+    "question": "Người bệnh tiểu đường có biến chứng bàn chân cần lưu ý gì khi chọn giày tập?",
+    "category": "exercise",
+    "expected_section": "Vận động",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["giày vừa vặn", "đế mềm", "vất sạch sỏi đá", "mặc tất cotton"]
+  },
+  {
+    "question_id": "q29",
+    "question": "Tại sao việc tập thể dục lại giúp giảm lượng đường trong máu?",
+    "category": "exercise",
+    "expected_section": "Vận động",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["tăng độ nhạy insulin", "cơ bắp tiêu thụ glucose", "giảm đề kháng insulin"]
+  },
+  {
+    "question_id": "q30",
+    "question": "Cần mang theo những đồ vật gì bên người khi đi tập thể dục ngoài trời?",
+    "category": "exercise",
+    "expected_section": "Vận động",
+    "expected_source": "Vinmec",
+    "expected_keywords": ["kẹo ngọt", "viên đường", "thẻ thông tin bệnh nhân", "nước uống"]
+  }
+]

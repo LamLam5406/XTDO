@@ -46,4 +46,5 @@ if [ -z "$PY" ]; then
 fi
 
 # shellcheck disable=SC2086
-exec $PY "$@"
+exec "$PY" "$@"
+
