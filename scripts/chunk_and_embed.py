@@ -191,7 +191,7 @@ def chunk_and_embed_all(pipeline_id: str) -> int:
 
     out_file = CHUNKS_DIR / "chunks.json"
     with open(out_file, "w", encoding="utf-8") as f:
-        json.dump(all_chunks, f, ensure_ascii=False, indent=2)
+        json.dump(all_chunks, f, ensure_ascii=False)
 
     elapsed = time.time() - start_time
     logger.info(f"[{pipeline_id}] Hoàn thành Chunking & Embedding: {len(all_chunks)} chunks (Dim: {len(vectors[0])}). Lưu tại {out_file} ({elapsed:.2f}s)")

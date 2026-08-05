@@ -28,10 +28,15 @@ env/
 .DS_Store
 Thumbs.db
 
-# Data (never commit large data)
-data/
+# Data
+data/v1/raw/
+data/qdrant_storage/
 *.db
 *.sqlite3
+
+# Giữ lại và theo dõi trên Git các file kết quả chunking để chia sẻ cho Team
+!data/v1/processed/documents.json
+!data/v1/chunks/chunks.json
 
 # Logs
 logs/
